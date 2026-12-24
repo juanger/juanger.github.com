@@ -6,7 +6,7 @@ categories:
   - AI
 ---
 
-I was thinking about where AI is taking the economy and concluded that it all comes down to scarcity, which is what economics studies: how we split up the things that run out. As humans we tend to want things, consumerism consumes us, and psychologists even have a name for why it never stops, the hedonic treadmill. If we keep going like this, we might feel the need to stop depending on the physical world, and the virtual one can, virtually (pun intended), give you everything.
+I was thinking about where AI is taking the economy, and what it will mean in a somewhat distant future, and concluded that it all comes down to scarcity, which is what economics studies: how we split up the things that run out. As humans we tend to want things, consumerism consumes us, and psychologists even have a name for why it never stops, the hedonic treadmill. If we keep going like this, we might feel the need to stop depending on the physical world, and the virtual one can, virtually (pun intended), give you everything.
 
 That reminded me of the movie The Matrix. "Humans as batteries" was never a good explanation, but Agent Smith tells Morpheus that the first Matrix was a perfect world where none suffered, and it was a disaster, "entire crops were lost." Did anyone ask why?
 

@@ -6,7 +6,7 @@ categories:
   - AI
 ---
 
-Estaba pensando hacia dónde lleva la IA a la economía y concluí que todo radica en la escasez, que es lo que estudia la economía: cómo repartimos las cosas que se acaban. Como humanos tendemos a querer cosas, el consumismo nos consume, y los psicólogos hasta tienen un nombre para explicar por qué nunca para, la caminadora hedónica. Si seguimos así, podríamos sentir la necesidad de dejar de depender del mundo físico, y el virtual puede, virtualmente (valga la redundancia), darte todo.
+Estaba pensando hacia dónde estará llevando la IA a la economía y las implicaciones que tendrá en un futuro algo lejano, y concluí que todo radica en la escasez, que es lo que estudia la economía: cómo repartimos las cosas que se acaban. Como humanos tendemos a querer cosas, el consumismo nos consume, y los psicólogos hasta tienen un nombre para explicar por qué nunca para, la caminadora hedónica. Si seguimos así, podríamos sentir la necesidad de dejar de depender del mundo físico, y el virtual puede, virtualmente (valga la redundancia), darte todo.
 
 Eso me recordó a la película The Matrix. Lo de "los humanos como baterías" nunca fue una buena explicación, pero el agente Smith le dice a Morfeo que la primera Matrix era un mundo perfecto donde nadie sufría, y que fue un desastre, "se perdieron cosechas enteras". ¿Alguien se preguntó por qué?
 
