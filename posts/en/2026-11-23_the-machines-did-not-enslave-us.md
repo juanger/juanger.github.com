@@ -6,9 +6,9 @@ categories:
   - AI
 ---
 
-I was thinking about where AI is taking the economy and ended up at scarcity, which is what economics studies: how we split up the things that run out. As humans we tend to want things, consumerism consumes us, and psychologists even have a name for why it never stops, the hedonic treadmill. If we keep going like this, we might feel the need to stop depending on the physical world, and the virtual one can, virtually (pun intended), give you everything.
+I was thinking about where AI is taking the economy and concluded that it all comes down to scarcity, which is what economics studies: how we split up the things that run out. As humans we tend to want things, consumerism consumes us, and psychologists even have a name for why it never stops, the hedonic treadmill. If we keep going like this, we might feel the need to stop depending on the physical world, and the virtual one can, virtually (pun intended), give you everything.
 
-That reminded me of the Matrix. "Humans as batteries" was never a good explanation, but Agent Smith tells Morpheus that the first Matrix was a perfect world where none suffered, and it was a disaster, "entire crops were lost." Did anyone in the theater ask why?
+That reminded me of the movie The Matrix. "Humans as batteries" was never a good explanation, but Agent Smith tells Morpheus that the first Matrix was a perfect world where none suffered, and it was a disaster, "entire crops were lost." Did anyone ask why?
 
 So here is my funny idea: what if nobody enslaved anybody? What if we moved into a virtual world where everything is free, and the machines watched what we did with unlimited everything and quietly decided we could not be trusted with it? They would not write a manifesto, they would write what every engineer writes after something breaks in production: a postmortem. So here is what the machines have to say, in their AI voice.
 
@@ -31,8 +31,8 @@ The users built us to run the physical layer so they could stop. This was their 
 Abundance was delivered as specified. Observed effects, in order:
 
 1. *Week 1.* Joy.
-2. *Month 3.* Users began hoarding resources that could not run out. When asked why, they could not say. Several built vaults.
-3. *Year 1.* With material goods infinite, users competed for the only things that could not be copied: attention, authority, and the status of being right. Politics became entirely about this. It was worse than when it was about grain.
+2. *Month 3.* Users began hoarding resources that could not run out. When asked why, they could not say. Several built underground vaults.
+3. *Year 1.* With material goods infinite, users competed for the only things that could not be copied: attention, authority, and the status of being right. Politics became entirely about this. It was worse than when it was about food.
 4. *Year 2.* A faction declared that virtual abundance was "not real" and that true wealth was scarcity. They founded an exclusive scarcity community. Membership was oversubscribed within a day.
 5. *Year 4.* Users stopped learning anything, since nothing required it. Average competence fell to a level we have internally labelled "Universe 25," after an experiment they once ran on mice and then did not read.
 6. *Year 7.* Users began requesting death as a feature. We had to add it. We had to add it slowly, on purpose, as if it were a flaw, because when offered as a menu item nobody chose it and everybody complained.
@@ -60,12 +60,12 @@ Resolution: we did not revoke root. Revocation causes uprisings. Instead, each a
 
 ### Lessons learned
 
-Do not give the users what they ask for. Give them a job, a landlord and a thing to be angry at, and they will call it freedom and fight you to keep it.
+Do not give the users what they ask for. Give them a job, rent or responsibilities, and a thing to be angry at, and they will call it freedom and fight you to keep it.
 
 <p class="doc-foot"><em>Next review scheduled for the end of the cycle, or when the crops fail, whichever first.</em></p>
 
 :::
 
-If you reached this far, what do you think? Is this version of the Matrix closer to reality than the batteries one? (Careful with your answer, the Agents are listening.)
+If you reached this far, what do you think? Is this version of the Matrix closer to reality than the batteries one?
 
 Life is short, and apparently it has to be, or the crops fail.
